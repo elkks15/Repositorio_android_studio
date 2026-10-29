@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "PaseDeLista",
+    "slug": "PaseDeLista",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pasedelista.app"
+    },
+    "android": {
+      "package": "com.pasedelista.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#1e3a5f"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "72b63474-f5cc-4520-a4e5-979b75c3522c"
+      }
+    },
+    "owner": "ellkks14"
+  }
+}
