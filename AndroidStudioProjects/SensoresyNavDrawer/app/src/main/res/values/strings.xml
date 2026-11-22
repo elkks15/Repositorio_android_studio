@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Sensores y NavDrawer</string>
+    <string name="nav_header_title">Mis sensores</string>
+    <string name="nav_header_subtitle">Actividad Android</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_giroscopio">Giroscopio</string>
+    <string name="nav_acelerometro">Acelerómetro</string>
+    <string name="nav_gps">GPS</string>
+    <string name="nav_magnetometro">Magnetómetro</string>
+    <string name="nav_open">Abrir menú</string>
+    <string name="nav_close">Cerrar menú</string>
+    <string name="splash_subtitle">Cargando…</string>
+    <string name="home_welcome">Bienvenido</string>
+    <string name="home_description">Abre el menú de la izquierda para ver cada sensor.</string>
+    <string name="sensor_no_disponible">Este sensor no está disponible</string>
+    <string name="eje_x">X: %1$.3f</string>
+    <string name="eje_y">Y: %1$.3f</string>
+    <string name="eje_z">Z: %1$.3f</string>
+    <string name="precision">Precisión: %1$s</string>
+    <string name="gps_latitud">Latitud: %1$.6f</string>
+    <string name="gps_longitud">Longitud: %1$.6f</string>
+    <string name="gps_altitud">Altitud: %1$.1f m</string>
+    <string name="gps_precision">Precisión: %1$.1f m</string>
+    <string name="gps_proveedor">Proveedor: %1$s</string>
+    <string name="gps_esperando">Esperando ubicación…</string>
+    <string name="gps_sin_permiso">Necesitas dar permiso de ubicación</string>
+    <string name="gps_activar">Dar permiso</string>
+    <string name="magnetometro_azimut">Azimut: %1$.1f°</string>
+    <string name="magnetometro_direccion">Dirección: %1$s</string>
+    <string name="unidad_rad_s">rad/s</string>
+    <string name="unidad_m_s2">m/s²</string>
+    <string name="unidad_ut">μT</string>
+</resources>

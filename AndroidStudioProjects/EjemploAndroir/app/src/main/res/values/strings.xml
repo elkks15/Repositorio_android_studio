@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">OropezaViola</string>
+    <string name="este_es_mi_primera_app">PrimeraFrase</string>
+    <string name="txt_boton1">Click me</string>
+    <string name="name">introduzca su frase</string>
+</resources>

@@ -1,0 +1,5 @@
+sdk.dir=/path/to/Android/sdk
+
+# Activa fases 6-7 (PostgreSQL + Supabase Realtime entre dos dispositivos)
+SUPABASE_URL=https://TU_PROYECTO.supabase.co
+SUPABASE_ANON_KEY=TU_ANON_KEY

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:title="@string/nav_home" />
+        <item
+            android:id="@+id/nav_giroscopio"
+            android:title="@string/nav_giroscopio" />
+        <item
+            android:id="@+id/nav_acelerometro"
+            android:title="@string/nav_acelerometro" />
+        <item
+            android:id="@+id/nav_gps"
+            android:title="@string/nav_gps" />
+        <item
+            android:id="@+id/nav_magnetometro"
+            android:title="@string/nav_magnetometro" />
+    </group>
+</menu>

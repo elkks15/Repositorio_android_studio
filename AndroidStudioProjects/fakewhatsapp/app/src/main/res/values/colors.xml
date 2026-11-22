@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="wa_teal">#FF075E54</color>
+    <color name="wa_green">#FF25D366</color>
+    <color name="wa_text">#FF111B21</color>
+    <color name="wa_secondary">#FF667781</color>
+    <color name="wa_chat_bg">#FFEFE7DE</color>
+    <color name="wa_sent">#FFD9FDD3</color>
+    <color name="wa_divider">#FFE9EDEF</color>
+    <color name="wa_input">#FFF0F2F5</color>
+    <color name="wa_tick">#FF8696A0</color>
+    <color name="wa_tick_read">#FF53BDEB</color>
+    <color name="wa_date">#FFE1E6E2</color>
+    <color name="wa_error">#FFC62828</color>
+    <color name="wa_header_soft">#D6FFFFFF</color>
+</resources>

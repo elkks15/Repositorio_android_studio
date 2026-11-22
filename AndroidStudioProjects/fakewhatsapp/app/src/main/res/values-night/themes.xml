@@ -1,0 +1,12 @@
+<resources>
+    <style name="Base.Theme.Fakewhatsapp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/wa_teal</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/wa_green</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/wa_teal</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+</resources>

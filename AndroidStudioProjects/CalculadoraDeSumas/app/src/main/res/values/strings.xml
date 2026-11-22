@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CalculadoraDeSumas</string>
+    <string name="numero1">Numero1</string>
+    <string name="numero2">Numero2</string>
+    <string name="sumar">sumar</string>
+    <string name="textview">TextView</string>
+</resources>
